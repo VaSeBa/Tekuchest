@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+*.exe
+*.log
+*.json
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.zip
+!Tekuchest/Справочник_столбцов.xlsx
