@@ -10,7 +10,6 @@ permissions:
 
 jobs:
   build:
-    if: ${{ github.event.repository.private == true }}
     runs-on: windows-2022
     timeout-minutes: 20
     defaults:
